@@ -20,9 +20,9 @@ Feature: Delete user using post api
     * def requestPayload =
     """
     {
-        "name": "Motunrayo",
+        "name": "Busayo",
         "gender": "female",
-        "status": "active"
+        "status": "inactive"
     }
     """
     * set requestPayload.email = randomString + "@gmail.com"
@@ -48,8 +48,8 @@ Feature: Delete user using post api
     When method DELETE
     Then status 204
     
-    #get the same with userId
-    Given url baseUrl + '/public/v2/users' + userId
+    # get the same with userId
+    Given url baseUrl + '/public/v2/users/' + userId
     When method GET
     Then status 404
     And match response.message == 'Resource not found'

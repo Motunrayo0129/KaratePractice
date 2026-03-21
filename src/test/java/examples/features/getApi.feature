@@ -2,7 +2,7 @@ Feature: Get Api Feature
 
 Scenario: Get User Details
 Given url baseUrl + '/public/v2/users'
-And path userID
+And path '8401609'
 When method GET
 Then status 200
 * print response
@@ -10,8 +10,7 @@ Then status 200
 * print jsonResponse
 * def actName = jsonResponse.name
 * print actName
-* match actName == 'Prem Kakkar'
-
+* match actName == 'Veda Bhat'
 
 Scenario: Get User Details -- User not found
 Given url baseUrl + '/public/v2/users'

@@ -6,8 +6,8 @@ Background:
     """
     {
        
-        "status": "inactive",
-        "email": "dubashi@gmail.com"
+        "status": "active",
+        "email": "varma_bhima@gmail.com"
     }
     """
 Scenario: Update a user with a given data
@@ -19,4 +19,4 @@ Then status 200
 And match response.id == '#present'
 And match response.name == '#present'
 And match response.name == 'Sudeva Dubashi'
-And match response.email == 'dubashi@gmail.com'
+And match response.email == 'varma_bhima@gmail.com'
